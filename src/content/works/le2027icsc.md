@@ -8,6 +8,7 @@ authors:
 year: 2027
 kind: conference
 status: "IEEE Conference on Computer Communications (INFOCOM), 2027"
+hot: true
 bibtex: |
   @inproceedings{le2027icsc,
     title     = {Inference-Centric Semantic Communication for Foundation-Model-Assisted Wireless Inference},
