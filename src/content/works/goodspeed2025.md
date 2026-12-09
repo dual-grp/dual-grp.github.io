@@ -15,7 +15,6 @@ kind: conference
 status: "IEEE Conference on Computer Communications (INFOCOM), 2026"
 url: https://arxiv.org/abs/2512.09963
 venue_url: https://doi.org/10.1109/INFOCOM59046.2026.11571335
-hot: true
 bibtex: |
   @inproceedings{goodspeed2025,
     title     = {GoodSpeed: Optimizing Fair Goodput with Adaptive Speculative Decoding in Distributed Edge Inference},
