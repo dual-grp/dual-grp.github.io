@@ -8,7 +8,7 @@ authors:
   - Nguyen H. Tran
 year: 2023
 kind: conference
-status: "IEEE INFOCOM 2023"
+status: "IEEE Conference on Computer Communications (INFOCOM), 2023"
 url: https://arxiv.org/abs/2212.12121
 venue_url: https://doi.org/10.1109/INFOCOM53939.2023.10229026
 code: https://github.com/dual-grp/FedPCA_Abnormal_Detection
