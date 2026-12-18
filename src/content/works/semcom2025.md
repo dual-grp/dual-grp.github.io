@@ -16,7 +16,6 @@ kind: journal
 status: "IEEE Journal on Selected Areas in Communications, 2026"
 url: https://arxiv.org/abs/2506.03167
 venue_url: https://doi.org/10.1109/JSAC.2026.3656885
-hot: true
 bibtex: |
   @article{semcom2025,
     title   = {Distributionally Robust Wireless Semantic Communication with Large AI Models},

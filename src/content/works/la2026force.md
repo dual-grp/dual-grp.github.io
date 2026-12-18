@@ -1,7 +1,7 @@
 ---
 title: "FORCE: Federated Orthogonality-Aware Low-Rank Adaptation for Communication-Efficient Fine-Tuning"
 authors:
-  - Van Quan La
+  - Quan Van La
   - Junming Huang
   - Nhat Huy Le
   - Phuong Tran
